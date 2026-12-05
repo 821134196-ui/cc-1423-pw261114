@@ -32,3 +32,11 @@ test-results/
 *.sqlite3-shm
 *.sqlite3-journal
 !*.traineddata.gz
+
+# rolloutctl 运行产物（持久化工作目录与报告）
+runs/
+*.journal.jsonl
+fabric.json
+outbox.jsonl
+fabric.config.json
+executor.lock
